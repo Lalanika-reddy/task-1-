@@ -9,7 +9,8 @@ This project is built from scratch using semantic **HTML5**, modern **CSS3**, an
 ## Features
 
 - **Responsive Design**: Auto-reflowing grids and flex items across mobile, tablet, and desktop screen sizes.
-- **Collapsible Mobile Menu**: Hamburger toggle animation that opens a slide-in full-screen navigation panel on mobile viewports.
+- **Collapsible Mobile Menu**: Hamburger toggle animation that opens a slide-in navigation panel on mobile viewports, featuring vertical scrollability (`overflow-y: auto`) to accommodate short/landscape screens.
+- **Background Scroll Locking**: Toggles a helper class on the `<body>` element when the mobile navigation menu is active to prevent background scroll leakage.
 - **Glassmorphism Panels**: UI layout mockups styled using CSS backdrop filters, subtle gradients, and translucent borders.
 - **Hover Spotlight Effect**: Interactivity on feature cards where the glow spotlight dynamically follows mouse movement.
 - **Floating Visuals**: Custom keyframe CSS animations simulating floating IDE windows and diagnostic statistics.

@@ -64,6 +64,10 @@ body {
   background-attachment: fixed;
 }
 
+body.nav-open {
+  overflow: hidden;
+}
+
 /* Typography Customizations */
 h1, h2, h3, h4 {
   font-family: var(--font-family-display);
@@ -905,6 +909,7 @@ ul {
     transform: translateY(-150%);
     transition: transform var(--transition-normal) cubic-bezier(0.77, 0.2, 0.05, 1.0);
     border-bottom: 1px solid var(--border-light);
+    overflow-y: auto;
   }
   
   .nav.active {

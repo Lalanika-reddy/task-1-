@@ -284,6 +284,7 @@
     toggleBtn.addEventListener('click', () => {
       toggleBtn.classList.toggle('active');
       nav.classList.toggle('active');
+      document.body.classList.toggle('nav-open');
     });
 
     // Close mobile nav when clicking nav links
@@ -292,6 +293,7 @@
       link.addEventListener('click', () => {
         toggleBtn.classList.remove('active');
         nav.classList.remove('active');
+        document.body.classList.remove('nav-open');
       });
     });
 
